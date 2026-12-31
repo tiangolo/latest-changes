@@ -4,6 +4,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group across 1 directory with 4 updates. PR [#145](https://github.com/tiangolo/latest-changes/pull/145) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group across 1 directory with 5 updates. PR [#142](https://github.com/tiangolo/latest-changes/pull/142) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 🔨 Delete `issue-manager` workflow. PR [#146](https://github.com/tiangolo/latest-changes/pull/146) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#144](https://github.com/tiangolo/latest-changes/pull/144) by [@YuriiMotov](https://github.com/YuriiMotov).
