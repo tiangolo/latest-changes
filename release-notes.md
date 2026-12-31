@@ -4,6 +4,8 @@
 
 ### Internal
 
+* ⬆ Bump the python-packages group across 1 directory with 5 updates. PR [#142](https://github.com/tiangolo/latest-changes/pull/142) by [@dependabot[bot]](https://github.com/apps/dependabot).
+* 🔨 Delete `issue-manager` workflow. PR [#146](https://github.com/tiangolo/latest-changes/pull/146) by [@YuriiMotov](https://github.com/YuriiMotov).
 * 🔒️ Generate GH actions workflow lockfile and bump Zizmor. PR [#144](https://github.com/tiangolo/latest-changes/pull/144) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆️ Bump setup-uv action to 10.0.1. PR [#138](https://github.com/tiangolo/latest-changes/pull/138) by [@YuriiMotov](https://github.com/YuriiMotov).
 * ⬆️ Bump Typer min version to `0.26.1`. PR [#139](https://github.com/tiangolo/latest-changes/pull/139) by [@YuriiMotov](https://github.com/YuriiMotov).
